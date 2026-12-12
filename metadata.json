@@ -1,0 +1,6 @@
+{
+  "name": "نبض ذهن | MindPulse",
+  "description": "اپلیکیشن ردیابی روانشناختی، حل مسئله، قطب‌نمای روزانه پولاریس، روتین‌های صوتی و برنامه‌ریزی شخصی — کاملاً فارسی، آفلاین و تقویم شمسی",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

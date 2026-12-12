@@ -1,0 +1,17 @@
+export const TABLE_METADATA: { name: string; persianTitle: string }[] = [
+  { name: 'mood_entries', persianTitle: 'ثبت‌های روحیه' },
+  { name: 'cliche_responses', persianTitle: 'پاسخ‌های کلیشه‌ای' },
+  { name: 'five_step_sessions', persianTitle: 'جلسات ۵ مرحله' },
+  { name: 'bad_to_good_tricks', persianTitle: 'تریک‌های بدتوگود' },
+  { name: 'pain_pleasure_decisions', persianTitle: 'تصمیمات رنج و لذت' },
+  { name: 'pain_pleasure_items', persianTitle: 'موارد رنج و لذت' },
+  { name: 'polaris_entries', persianTitle: 'ثبت‌های پولاریس' },
+  { name: 'polaris_field_templates', persianTitle: 'سوالات پولاریس' },
+  { name: 'routines', persianTitle: 'آیتم‌های روتین' },
+  { name: 'routine_logs', persianTitle: 'سوابق انجام روتین' },
+  { name: 'goals', persianTitle: 'اهداف' },
+  { name: 'brain_dumps', persianTitle: 'خلوت ذهن' },
+  { name: 'quick_tasks', persianTitle: 'کارهای یهویی' },
+  { name: 'decision_audits', persianTitle: 'پایش تصمیمات و اقدامات' },
+  { name: 'settings', persianTitle: 'تنظیمات' },
+];

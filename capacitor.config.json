@@ -1,0 +1,15 @@
+{
+  "appId": "com.mindpulse.app",
+  "appName": "نبض ذهن",
+  "webDir": "dist",
+  "backgroundColor": "#0B0E17",
+  "android": {
+    "backgroundColor": "#0B0E17",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
