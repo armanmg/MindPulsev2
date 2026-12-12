@@ -40,13 +40,14 @@ jobs:
 
       - name: نصب وابستگی‌ها و بیلد نسخه وب
         run: |
-          npm install
+          npm install --legacy-peer-deps
           npm run build
+          rm -rf dist/assets/aistudio
           (cd dist && zip -r ../MindPulse-Web-v2.0.zip .)
 
       - name: آماده‌سازی پروژه نیتیو اندروید (Capacitor)
         run: |
-          npm install --no-save @capacitor/core@^7 @capacitor/cli@^7 @capacitor/android@^7
+          npm install --no-save --legacy-peer-deps @capacitor/core@^7 @capacitor/cli@^7 @capacitor/android@^7
           npx cap add android
           npx cap sync android
 
@@ -84,7 +85,8 @@ jobs:
 
       - name: امضای دیجیتال فایل APK (قابل نصب روی تمام گوشی‌های اندروید و سامسونگ)
         run: |
-          BUILD_TOOLS_DIR="$(ls -d ${ANDROID_HOME}/build-tools/35.* ${ANDROID_HOME}/build-tools/* 2>/dev/null | head -n 1)"
+          SDK_ROOT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          BUILD_TOOLS_DIR="$(ls -d ${SDK_ROOT}/build-tools/35.* ${SDK_ROOT}/build-tools/* 2>/dev/null | head -n 1)"
           RAW_APK="android/app/build/outputs/apk/release/app-release-unsigned.apk"
           if [ ! -f "$RAW_APK" ]; then
             RAW_APK="android/app/build/outputs/apk/release/app-release.apk"
